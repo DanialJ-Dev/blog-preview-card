@@ -1,0 +1,75 @@
+@font-face {
+    font-family: Figtree;
+    src: url('./assets/fonts/Figtree-VariableFont_wght.ttf');
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Figtree;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: #f4d04e;
+}
+
+.card{
+    border: 1px solid #000;
+    background: #fff;
+    width: 380px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 0px 0px rgba(0,0,0,1);
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px 0 20px;
+}
+.image img{
+    border-radius: 10px;
+}
+
+.content{
+    padding: 20px;
+}
+
+.state p{
+    font-size: 14px;
+    font-weight: bold;
+    background: #f4d04e;
+    display: inline;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.date{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.description{
+    color: gray;
+}
+
+.state, .date, .title, .description, .author{
+    margin: 0 0 20px 0;
+}
+
+.author{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+.author img{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
